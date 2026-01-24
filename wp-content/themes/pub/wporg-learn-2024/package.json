@@ -28,6 +28,6 @@
 		"format": "wp-scripts format src -- --config=../../../../.prettierrc.js"
 	},
 	"dependencies": {
-		"lodash": "^4.17.21"
+		"lodash": "^4.17.23"
 	}
 }
